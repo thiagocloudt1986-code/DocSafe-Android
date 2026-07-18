@@ -1,0 +1,6 @@
+{
+  "name": "AegisDocs AI",
+  "description": "Gerenciamento inteligente de documentos com OCR do Gemini, gráficos de consumo e sincronização automática com Google Drive e Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
